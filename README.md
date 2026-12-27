@@ -9,4 +9,4 @@ This dataset can be used for habitat conservation by tracking population size to
 **Name:** A Course in Machine Learning\
 **Author:** Hal Daumé III\
 **URL:** http://ciml.info/ \
-I have always found machine learning fascinating due to the countless real-life applications that AI is able to assist with, and I hope to learn more about these models function while applying them to my own projects. 
+I have always found machine learning fascinating due to the countless real-life applications that AI is able to assist with, and I hope to learn  about how these models function while applying them to my own projects. 
